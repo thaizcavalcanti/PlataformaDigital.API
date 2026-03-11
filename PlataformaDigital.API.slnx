@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/1 - PRESENTATION/">
+    <Project Path="1 - PRESENTATION/PlataformaDigital.API/PlataformaDigital.API.csproj" />
+    <Project Path="1 - PRESENTATION/PlataformaDigital.API.Tests/PlataformaDigital.API.Tests.csproj" />
+  </Folder>
+  <Folder Name="/2 - APPLICATION/">
+    <Project Path="2 - APPLICATION/PlataformaDigital.Application/PlataformaDigital.Application.csproj" />
+    <Project Path="2 - APPLICATION/PlataformaDigital.Application.Tests/PlataformaDigital.Application.Tests.csproj" />
+  </Folder>
+  <Folder Name="/3 - DOMAIN/">
+    <Project Path="3 - DOMAIN/PlataformaDigital.Domain/PlataformaDigital.Domain.csproj" />
+    <Project Path="3 - DOMAIN/PlataformaDigital.Domain.Tests/PlataformaDigital.Domain.Tests.csproj" />
+  </Folder>
+  <Folder Name="/4 - INFRASTRUCTURE/">
+    <Project Path="4 - INFRASTRUCTURE/PlataformaDigital.Infra.Data/PlataformaDigital.Infra.Data.csproj" />
+    <Project Path="4 - INFRASTRUCTURE/PlataformaDigital.Infra.Data.Tests/PlataformaDigital.Infra.Data.Tests.csproj" />
+  </Folder>
+</Solution>
